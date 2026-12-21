@@ -42,8 +42,8 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 <header><small>INGLÉS CERQUITA</small><br><span class="kicker">Regalo gratis · 7 sonidos</span><h1>Los 7 sonidos del inglés que más confunden</h1><p>Un audio de 3 minutos y medio y una guía con ejemplos.</p><img src="logo.png" alt="Logo de Inglés Cerquita: dos globos de diálogo juntos" width="130" height="130"></header>
 <main class="wrap"><form id="f" data-word="SONIDOS" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFAD1wpj21j_Gv8vbjARzX9CXvPTVb8dkpllbwaeBjmg1T10YNxS4612_hyBH44nrSVS9Q6IM8R3UUq6doANGCd2eZeJm8kn5XRWLRU3cRtI-XzcsZfdpw4vZa8mBej9LK2hGaq4AEdLb2OOQ_3oSt0GT8qXsaVsJfZkC_uu4rGrugvhFXqGEgQ8u0k9sdjzTcCL--H0cdgFE_lQ==" action="https://7f2bed58.sibforms.com/serve/MUIFAD1wpj21j_Gv8vbjARzX9CXvPTVb8dkpllbwaeBjmg1T10YNxS4612_hyBH44nrSVS9Q6IM8R3UUq6doANGCd2eZeJm8kn5XRWLRU3cRtI-XzcsZfdpw4vZa8mBej9LK2hGaq4AEdLb2OOQ_3oSt0GT8qXsaVsJfZkC_uu4rGrugvhFXqGEgQ8u0k9sdjzTcCL--H0cdgFE_lQ==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:inglescerquita@nacremedia.com">inglescerquita@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Dices la palabra bien. Pero la otra persona entiende otra.</p><p>Lo repites más despacio. Te mira. Sonríe con cortesía.</p><p>Casi siempre es un solo sonido chiquito.</p>
@@ -53,7 +53,7 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-pack.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="Las inscripciones abren muy pronto. Vuelve en unos días.";b.disabled=false;return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");

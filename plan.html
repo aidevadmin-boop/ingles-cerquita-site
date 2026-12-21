@@ -42,8 +42,8 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 <header><small>INGLÉS CERQUITA</small><br><span class="kicker">Regalo gratis · plan de 30 noches</span><h1>Tu plan de 30 noches para empezar con el inglés</h1><p>Un PDF de 2 páginas con casillas para marcar.</p><img src="logo.png" alt="Logo de Inglés Cerquita: dos globos de diálogo juntos" width="130" height="130"></header>
 <main class="wrap"><form id="f" data-word="PLAN" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFAKUQqMx8mhgE4W7bnDAJfudAoD5bAsnSQFAw3i3PE2My3NzENj0AniX6aRf-ahCRHlF9qeQ_04QzE4Dq-_TgeDsTd5NIoIzaA282zuc0afyc_NfPTmAHOrtj59EavLVeISPKRZ-Jk7KKypSNj2Y_cvqj7TBviXA4WuC8t_k56U41bngd1UIq8421o2HzoILuxEkVfQCuwPCgUQ==" action="https://7f2bed58.sibforms.com/serve/MUIFAKUQqMx8mhgE4W7bnDAJfudAoD5bAsnSQFAw3i3PE2My3NzENj0AniX6aRf-ahCRHlF9qeQ_04QzE4Dq-_TgeDsTd5NIoIzaA282zuc0afyc_NfPTmAHOrtj59EavLVeISPKRZ-Jk7KKypSNj2Y_cvqj7TBviXA4WuC8t_k56U41bngd1UIq8421o2HzoILuxEkVfQCuwPCgUQ==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:inglescerquita@nacremedia.com">inglescerquita@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Cada enero te prometes estudiar inglés.</p><p>Y cada febrero, el curso sigue en el celular, sin abrir.</p><p>No te falta ganas. Te falta saber qué toca esta noche.</p>
@@ -53,7 +53,7 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-pack.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="Las inscripciones abren muy pronto. Vuelve en unos días.";b.disabled=false;return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");

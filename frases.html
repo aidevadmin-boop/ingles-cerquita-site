@@ -42,8 +42,8 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 <header><small>INGLÉS CERQUITA</small><br><span class="kicker">Regalo gratis · 100 frases</span><h1>100 frases en inglés para tu día</h1><p>Una guía en PDF de 16 páginas, en 10 temas.</p><img src="logo.png" alt="Logo de Inglés Cerquita: dos globos de diálogo juntos" width="130" height="130"></header>
 <main class="wrap"><form id="f" data-word="FRASES" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFANYr7QN7_ciVUQslRzWO0tlkCfRXt_5q7I5wjM9B0VgjvafgGU8QCHrQ7EO2UtKkOR88AHLK1N6S_g1fMQ5fKg9n9sMT56YjU86mwOLMij_CJw6xN91Rf2JU4QmxB5Tip8K1vVccGN9l2WvqSCNLUZVaF2EZli-sGw92oROHk-zJ4pPLLxIyl9eeYtMEm7O-8wxH2h3u2vLWAQ==" action="https://7f2bed58.sibforms.com/serve/MUIFANYr7QN7_ciVUQslRzWO0tlkCfRXt_5q7I5wjM9B0VgjvafgGU8QCHrQ7EO2UtKkOR88AHLK1N6S_g1fMQ5fKg9n9sMT56YjU86mwOLMij_CJw6xN91Rf2JU4QmxB5Tip8K1vVccGN9l2WvqSCNLUZVaF2EZli-sGw92oROHk-zJ4pPLLxIyl9eeYtMEm7O-8wxH2h3u2vLWAQ==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:inglescerquita@nacremedia.com">inglescerquita@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Sabes decir «hello» y «thank you».</p><p>Pero cuando quieres pedir algo en la tienda o avisar que vas tarde, no te sale nada.</p><p>No te falta inglés. Te faltan las frases de todos los días.</p>
@@ -53,7 +53,7 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-pack.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="Las inscripciones abren muy pronto. Vuelve en unos días.";b.disabled=false;return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");
