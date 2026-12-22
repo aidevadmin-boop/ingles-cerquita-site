@@ -82,7 +82,7 @@ footer{background:var(--ink);color:#E1F2EF;font-size:14px;padding:26px 22px;text
 (function(){var G={"DORMIR": {"h": "x", "o": "tu lección 1"}, "VIAJE": {"h": "x", "o": "tus 25 frases de viaje"}, "SONIDOS": {"h": "x", "o": "tu guía de 7 sonidos"}, "PLAN": {"h": "x", "o": "tu plan de 30 noches"}, "FRASES": {"h": "x", "o": "tus 100 frases"}};
 var p=new URLSearchParams(location.search).get("guia");
 if(p&&G[p.toUpperCase()]){var g=G[p.toUpperCase()],b=document.getElementById("paso");b.style.display="block";
-b.innerHTML="<div style='font-size:24px;line-height:1.2;margin-bottom:6px'>Paso 2 de 3 · Aún falta un paso</div><div style='font-size:18px;font-weight:700'>Baja hasta el final de esta página y toca <u>«No gracias, me quedo con mi regalo»</u> para ver cómo recibir tu regalo. ⬇️</div>";b.style.cssText="display:block;background:#E8B84A;color:#15202B;padding:18px 16px;text-align:center;font-family:inherit;font-weight:800;border-bottom:3px solid #15202B";
+b.innerHTML="<div style='font-size:24px;line-height:1.2;margin-bottom:6px'>Paso 2 de 3 · Tu regalo ya va a tu correo</div><div style='font-size:18px;font-weight:700'>Al final de esta página te decimos cómo abrirlo y asegurarte de que te llegue. ⬇️</div>";b.style.cssText="display:block;background:#E8B84A;color:#15202B;padding:18px 16px;text-align:center;font-family:inherit;font-weight:800;border-bottom:3px solid #15202B";
 /* only visitors coming from a gift sign-up see the steps and the No gracias link; email visitors do not */document.getElementById("stepsbar").style.display="block";var sk=document.getElementById("skip");if(sk){sk.href="regalo-"+p.toLowerCase()+".html?paso=3";sk.style.display="block"}
 document.getElementById("h1").textContent="El Método Espía"}})();
 </script></body></html>
